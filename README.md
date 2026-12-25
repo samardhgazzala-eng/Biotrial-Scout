@@ -24,6 +24,23 @@ biotrial-scout "BRCA1"                              # full summary (two LLM call
 biotrial-scout "BRCA1" --max-results 3              # fewer records, fewer tokens
 ```
 
+## Try it on any gene
+
+No key is needed for the no-AI mode, which copies the most relevant sentences from PubMed and ClinicalTrials.gov results:
+
+```
+biotrial-scout "EPAS1" --no-ai
+biotrial-scout "TP53" --no-ai --max-results 10
+```
+
+For a written AI summary, sign in or set a key first:
+
+```
+biotrial-scout "EPAS1"
+```
+
+Summaries are for reading and research only. Check important facts against the original papers.
+
 ## Token controls
 
 - At most 5 records per source by default (`--max-results`, up to 10).
