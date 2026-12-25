@@ -1,0 +1,13 @@
+# Local environment and build output
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+
+# Generated data: fetched paper text and summaries
+papers/
+
+# Secrets: never commit API keys
+.env
+*.key

@@ -1,0 +1,16 @@
+[project]
+name = "biotrial-scout"
+version = "0.1.0"
+description = "Summarizes public PubMed and ClinicalTrials.gov results. Educational use only."
+requires-python = ">=3.10"
+dependencies = ["anthropic>=1.0", "requests>=2.31", "truststore>=0.9"]
+
+[project.scripts]
+biotrial-scout = "biotrial_scout.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["biotrial_scout"]
